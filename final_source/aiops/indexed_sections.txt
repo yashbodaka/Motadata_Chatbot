@@ -1,0 +1,447 @@
+1 Motadata Aiops Docs
+1.1 Api Documentation
+1.1.1 Aiops Api Documentation
+1.1.2 Fetch Monitors Details
+1.1.3 Retrieve Aggregated Metric Data For Multiple Counters
+1.1.4 Retrieve All Performance Metrics Dashboards
+1.1.5 Retrieve Detailed Information About All Monitors
+1.1.6 Retrieve Detailed Information About Instances Using Monitor Id
+1.1.7 Retrieve Details Of A Specific Widget Like Widget Name By Its Id
+1.1.8 Retrieve Historical Time Series Data For A Single Metric
+1.1.9 Retrieve Monitor Details By Filter
+1.1.10 Retrieve Monitor Details By Status
+1.1.11 Retrieve Monitor Status Using Monitor Id
+1.1.12 Retrieve Monitors From Group
+1.1.13 Retrieve Monitors With Specific Alert Severity
+1.1.14 Retrieve Performance Metrics Information Based On Widget Id
+1.1.15 Retrieve The Last Poll Information For A Monitor
+1.1.16 Retrieve Widgets From A Specific Dashboard
+1.2 Adding And Managing Devices
+1.2.1 Adding Cloud Devices For Monitoring
+1.2.2 Adding Network Devices For Monitoring
+1.2.3 Adding Servers For Monitoring
+1.2.4 Adding Virtualization Devices For Monitoring
+1.2.5 Adding Wireless Devices For Monitoring
+1.2.6 Adding Ipsla Devices For Monitoring
+1.2.7 Adding Sdn Devices For Monitoring
+1.2.8 Adding Container Devices For Monitoring
+1.2.9 Adding Container Orchestration Devices For Monitoring
+1.2.10 Adding Hcl Devices For Monitoring
+1.2.11 Adding Other Devices For Monitoring
+1.2.12 Adding Service Checks For Monitoring
+1.2.13 Adding Storage Devices For Monitoring
+1.2.14 Azure Integration Steps
+1.2.15 Credential Profile
+1.2.16 Discovery Profile
+1.2.17 Office Integration Steps
+1.2.18 Overview
+1.3 Metric Analysis
+1.3.1 Comparing Metric Value With Its Past Values
+1.3.2 Metric Explorer
+1.3.3 Overview
+1.3.4 Anomaly Metric Explorer
+1.3.5 Forecast Metric Explorer
+1.3.6 Share Metric Explorer
+1.4 Reports
+1.4.1 Availability Flap Summary Reports
+1.4.2 Custom Active Alerts Reports
+1.4.3 Custom Availability Alerts Reports
+1.4.4 Custom Availability Reports
+1.4.5 Custom Flow Analytics Reports
+1.4.6 Custom Inventory Reports
+1.4.7 Custom Log Analytics Reports
+1.4.8 Custom Metric Alerts Reports
+1.4.9 Custom Performance Reports
+1.4.10 Custom Script Reports
+1.4.11 How To Create Custom Reports
+1.4.12 Inbuilt Reports
+1.4.13 Log Events Reports
+1.4.14 Overview
+1.4.15 Polling Data Reports
+1.5 Agent Based Monitoring System
+1.5.1 Agent Overview
+1.5.2 Architecture Of Agent Based Setup
+1.5.3 Metric Log Configuration
+1.6 Alerts And Policies
+1.6.1 Aiops Policies
+1.6.1.1 Anomaly Policy
+1.6.1.2 Forecast Policy
+1.6.1.3 Overview
+1.6.2 Alert Correlation
+1.6.3 Basic Policies
+1.6.3.1 Availability Policy
+1.6.3.2 Flow Policy
+1.6.3.3 Log Policy
+1.6.3.4 Metric Policy
+1.6.3.5 Netroute Policy
+1.6.3.6 Operators
+1.6.3.7 Overview
+1.6.3.8 Trap Policy
+1.6.4 Configuring Policies To Setup Alerts
+1.6.5 How Do Alerts And Policies Work
+1.6.6 Macros Alerts And Policies
+1.6.7 View And Manage Alerts
+1.6.8 What Are The Different Alert Severities
+1.6.9 What Are The Different Alert Types
+1.7 Audit Trail
+1.7.1 Overview
+1.8 Backup Restore Management
+1.8.1 Backup Profile
+1.8.2 Overview
+1.8.3 Restoring Backups
+1.8.4 Storage Profile
+1.9 Compliance
+1.9.1 Audit Policy
+1.9.2 Creating Rules
+1.9.3 Ensuring Benchmarks
+1.9.4 Overview
+1.10 Dashboards
+1.10.1 Actions On The Widget
+1.10.2 Adding Style And Sorting Details
+1.10.3 Overview
+1.10.4 Querying
+1.10.5 Visualization
+1.10.6 Widgets
+1.10.7 Actions Available On The Dashboard
+1.10.8 How To Create Your Own Dashboard
+1.11 Faqs
+1.11.1 Adding Devices
+1.11.2 Monitor Rediscovery
+1.11.3 Tags
+1.12 Flow Analysis
+1.12.1 Network Observability Through Flow Analysis
+1.12.2 Flow Configurations
+1.12.3 Flow Explorer
+1.12.4 How To Analyze The Flow Data
+1.12.5 Preset Dashboards
+1.13 Getting Started
+1.13.1 Common Ui Elements Across Motadata
+1.13.2 Configuring Your Profile
+1.13.3 Deployment Architecture Overview
+1.13.4 Health Monitoring Screen
+1.13.5 Installation Guide
+1.13.5.1 Installation Guide Agent
+1.13.5.2 Motadata Aiops Installation Guide
+1.13.5.3 Motadata Aiops Installation Guide Dr
+1.13.5.4 Motadata Aiops Installation Guide Ha
+1.13.5.5 Motadata Aiops Installation Guide Ha Wan
+1.13.5.6 Motadata Aiops Installation Guide Collector
+1.13.5.7 Motadata Aiops Installation Guide Distributed
+1.13.6 Starting With Flow
+1.13.7 Starting With Logs
+1.13.8 Starting With Metrics
+1.13.9 Starting With Motadata Support
+1.13.10 Supported Infrastructure Types Motadata
+1.14 Integration Profile
+1.14.1 Atlassian Jira
+1.14.1.1 Aiops To Jira Integration
+1.14.2 Create Integration Profile
+1.14.3 Microsoft Teams
+1.14.3.1 Aiops To Microsoft Teams Integration
+1.14.4 Servicenow Integration
+1.14.4.1 Aiops To Servicenow Integration
+1.14.4.2 Create Servicenow Integration Profile
+1.14.5 Serviceops Integration
+1.14.5.1 Aiops To Serviceops Integration
+1.14.5.2 Serviceops Incidents Using Aiops Alerts
+1.14.5.3 Serviceops To Aiops Integration
+1.15 Integrations
+1.15.1 Esxi
+1.15.2 Ibm Aix
+1.15.3 Netapp Ontap Cluster
+1.15.4 Active Directory
+1.15.5 Alaxala Network Router
+1.15.6 Alaxala Network Switch
+1.15.7 Alteon Websystems Switch
+1.15.8 American Power Conversion Ups
+1.15.9 Apache Http
+1.15.10 Apache Tomcat
+1.15.11 Apc Netbotz Ups
+1.15.12 Apresia Switch
+1.15.13 Arris Interactive Ups
+1.15.14 Aruba Wireless
+1.15.15 Aws
+1.15.16 Aws Application Elb
+1.15.17 Aws Autoscaling
+1.15.18 Aws Billing
+1.15.19 Aws Cloud Front
+1.15.20 Aws Document Db
+1.15.21 Aws Dynamo Db
+1.15.22 Aws Ebs
+1.15.23 Aws Ec2
+1.15.24 Aws Elastic Beanstalk
+1.15.25 Aws Lambda
+1.15.26 Aws Network Elb
+1.15.27 Aws Rds
+1.15.28 Aws S3
+1.15.29 Aws Sns
+1.15.30 Aws Sqs
+1.15.31 Azure Application Gateway
+1.15.32 Azure Billing
+1.15.33 Azure Blob Storage
+1.15.34 Azure Cdn
+1.15.35 Azure Cosmos Db
+1.15.36 Azure File Storage
+1.15.37 Azure Functions
+1.15.38 Azure Load Balancer
+1.15.39 Azure Mysql Db
+1.15.40 Azure Postgresql Db
+1.15.41 Azure Queue Storage
+1.15.42 Azure Service Bus
+1.15.43 Azure Services
+1.15.44 Azure Sql Db
+1.15.45 Azure Storage
+1.15.46 Azure Table Storage
+1.15.47 Azure Vm
+1.15.48 Azure Vm Scaleset
+1.15.49 Azure Webapp Service
+1.15.50 Barracuda Email Gateway
+1.15.51 Barracuda Networks Firewall
+1.15.52 Bind9
+1.15.53 Brocade Communications Switch
+1.15.54 Cayman Ups
+1.15.55 Checkpoint Firewall
+1.15.56 Cisco Aci
+1.15.57 Cisco Firewall
+1.15.58 Cisco Meraki
+1.15.59 Cisco Router
+1.15.60 Cisco Sdwan
+1.15.61 Cisco Switch
+1.15.62 Cisco Wireless
+1.15.63 Citrix Xen
+1.15.64 Citrix Xen Cluster
+1.15.65 Cyberoam Firewall
+1.15.66 Cyberpower Ups
+1.15.67 Dell Emc Unity
+1.15.68 Dell Switch
+1.15.69 Delta Electronics Ups
+1.15.70 Digipower Ups
+1.15.71 Directory Monitoring
+1.15.72 Dlink Router
+1.15.73 Dlink Switch
+1.15.74 Dns Check
+1.15.75 Domain
+1.15.76 Dotnet
+1.15.77 Eaton Ups
+1.15.78 Email
+1.15.79 Emerson Computer Power Ups
+1.15.80 Emerson Network Power Ups
+1.15.81 Extreme Networks Switch
+1.15.82 F5Networks Loadbalancer
+1.15.83 File Monitoring
+1.15.84 Fortinet Firewall
+1.15.85 Ftp
+1.15.86 H3C Router
+1.15.87 H3C Switch
+1.15.88 Haproxy
+1.15.89 Hewlett Switch
+1.15.90 Hp Ux
+1.15.91 Hpe 3Par
+1.15.92 Hpe Primera
+1.15.93 Hpe Store Once
+1.15.94 Hpeilo
+1.15.95 Huawei Router
+1.15.96 Huawei Switch
+1.15.97 Hyper V
+1.15.98 Hyper V Cluster
+1.15.99 Ibm Db2
+1.15.100 Ibm Mq
+1.15.101 Ibm Websphere
+1.15.102 Icmp Echo
+1.15.103 Icmp Jitter
+1.15.104 Icmp Path Echo
+1.15.105 Idrac
+1.15.106 Iis
+1.15.107 Juniper Firewall
+1.15.108 Juniper Router
+1.15.109 Juniper Switch
+1.15.110 Lighttpd
+1.15.111 Linux Dhcp
+1.15.112 Mariadb
+1.15.113 Meraki Wireless
+1.15.114 Microsoft Azure
+1.15.115 Microsoft Exchange
+1.15.116 Microsoft Exchange Online
+1.15.117 Microsoft One Drive
+1.15.118 Microsoft Sharepoint
+1.15.119 Microsoft Teams
+1.15.120 Mikrotik Router
+1.15.121 Mikrotik Switch
+1.15.122 Msmq
+1.15.123 Mssql
+1.15.124 Mysql
+1.15.125 Netgear Switch
+1.15.126 Nginx
+1.15.127 Ntp
+1.15.128 Nutanix Host
+1.15.129 Nutanix Prism
+1.15.130 Oracle
+1.15.131 Palo Alto Firewall
+1.15.132 Phoenixtec Ups
+1.15.133 Ping
+1.15.134 Postgresql
+1.15.135 Pulsesecure Firewall
+1.15.136 Rabbitmq
+1.15.137 Radius
+1.15.138 Radware Loadbalancer
+1.15.139 Radware Router
+1.15.140 Radware Switch
+1.15.141 Rhel
+1.15.142 Ruckus Wireless
+1.15.143 Sap Hana
+1.15.144 Sap Max Db
+1.15.145 Schneider Electric Ups
+1.15.146 Socomec Sicon Ups
+1.15.147 Solaris
+1.15.148 Sonicwall Firewall
+1.15.149 Ssl
+1.15.150 Suse
+1.15.151 Sybase
+1.15.152 Symantec Email Gateway
+1.15.153 Toshiba Ups
+1.15.154 Tripp Lite Ups
+1.15.155 Ubuntu
+1.15.156 Url
+1.15.157 Valere Power Ups
+1.15.158 Vlan
+1.15.159 Vmware Vcenter
+1.15.160 Watchguard Firewall
+1.15.161 Wildfly
+1.15.162 Windows
+1.15.163 Windows Cluster
+1.15.164 Windows Dhcp
+1.15.165 Windows Dns
+1.15.166 Windows Rdp
+1.15.167 Zimbra
+1.16 Log Management
+1.16.1 How To Start A Live Tail
+1.16.2 How To View And Analyze The Logs
+1.16.3 Log Analytics
+1.16.4 Log Collector
+1.16.5 Log Forwarder
+1.16.6 Log Ingestion
+1.16.7 Log Inventory
+1.16.8 Log Mechanism
+1.16.9 Log Parsing
+1.16.10 Log Search
+1.16.11 Overview
+1.16.12 Types Of Parsers
+1.17 Markdown Page
+1.18 Monitors
+1.18.1 Configure The Monitoring Time Period
+1.18.2 Configuring A Monitor Maintenance Window
+1.18.3 Custom Monitoring Fields
+1.18.4 File And Directory Monitoring
+1.18.5 How To Delete A Monitor
+1.18.6 How To Edit Monitor Properties
+1.18.7 Monitor Rediscovery
+1.18.8 Monitor Screen
+1.18.9 Monitor Settings
+1.18.10 Netroute Monitoring
+1.18.11 Process Monitoring
+1.18.12 Service Monitoring
+1.18.13 Snmp Device Catalog
+1.18.14 Topology Scanner
+1.18.15 What Is A Monitor
+1.19 Motadata Aiops Upgrade
+1.19.1 Overview
+1.19.2 Upgrades
+1.19.2.1 Ubuntu20To24
+1.19.2.2 Upgrade8011
+1.19.2.3 Upgrade809
+1.19.2.4 Upgrade810
+1.19.2.5 Upgrade812
+1.19.2.6 Upgrade813
+1.19.2.7 Upgrade814
+1.19.2.8 Upgrade815
+1.19.2.9 Upgrade816
+1.19.2.10 Upgrade817
+1.19.2.11 Upgrade818
+1.19.2.12 Upgrade819
+1.19.2.13 Upgrade820
+1.19.2.14 Upgrade821
+1.19.2.15 Upgrade822
+1.19.2.16 Upgrade823
+1.19.2.17 Upgrade824
+1.20 Netroute
+1.20.1 Creating Netroute
+1.20.2 Overview
+1.20.3 Visualize Netroute
+1.21 Network Configuration Management
+1.21.1 Adding Devices For Network Configuration Management
+1.21.2 Backup Restore Ncm Devices
+1.21.3 Firmware Upgrade
+1.21.4 Firmware Upgrade Commands Ncm Template
+1.21.5 Ncm Device Inventory
+1.21.6 Ncm Device Template
+1.21.7 Ncm Explorer
+1.21.8 Ncm Macros And Prompts
+1.21.9 Ncm Runbooks
+1.21.10 Overview
+1.22 Plugin Management
+1.22.1 Log Parser Plugin
+1.22.1.1 Overview
+1.22.2 Metric Plugins
+1.22.2.1 Create Custom Metric Plugin
+1.22.2.2 Create Database Metric Plugin
+1.22.2.3 Create Http Metric Plugin
+1.22.2.4 Create Powershell Metric Plugin
+1.22.2.5 Create Snmp Metric Plugin
+1.22.2.6 Create Ssh Metric Plugin
+1.22.2.7 How To Create A Metric Plugin
+1.22.2.8 Overview
+1.22.3 Runbook
+1.22.3.1 Overview
+1.22.4 Topology Plugin
+1.22.4.1 Overview
+1.23 Runbooks
+1.23.1 Custom Runbook
+1.23.2 Database Runbook
+1.23.3 How To Clone A Runbook
+1.23.4 How To Create A Runbook
+1.23.5 How To Schedule A Runbook Execution
+1.23.6 Http Runbook
+1.23.7 Inbuilt Runbooks
+1.23.8 Overview
+1.23.9 Powershell Runbook
+1.23.10 Snmp Runbook
+1.23.11 Ssh Runbook
+1.23.12 Trace Route Runbook
+1.24 Search
+1.25 System Settings Module
+1.25.1 Tfa First Time Setup
+1.25.2 Backup Profile
+1.25.3 Collector Settings
+1.25.4 Data Retention
+1.25.5 Mac Address List
+1.25.6 Mail Server Settings
+1.25.7 Proxy Server Settings
+1.25.8 Rebranding
+1.25.9 Rule Based Tags
+1.25.10 Sms Server Settings
+1.25.11 Storage Profile
+1.25.12 Two Factor Authentication
+1.26 Tag Management
+1.26.1 Assign Tags
+1.26.2 Tag Overview
+1.26.3 Tags Best Practices
+1.27 Topology
+1.27.1 Cloud Virtualization Topology
+1.27.2 How Does Topology Help
+1.27.3 Network Topology
+1.27.4 Topology Overview
+1.27.5 Using The Topology Map
+1.28 Trap Management
+1.28.1 Snmp Trap Explorer
+1.28.2 Snmp Trap Forwarder
+1.28.3 Snmp Trap Listener
+1.28.4 Snmp Trap Profile
+1.28.5 Snmp Trap Overview
+1.28.6 Trap Processing
+1.29 User Settings
+1.29.1 Creating A New User
+1.29.2 Ldap Server Settings
+1.29.3 Overview
+1.29.4 Password Policy
+1.29.5 Personal Token
+1.29.6 Single Sign On

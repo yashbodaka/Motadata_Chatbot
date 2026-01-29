@@ -1,0 +1,8 @@
+flask
+python-dotenv
+langchain
+langchain-google-genai
+langchain-groq
+lxml
+markdown
+bleach
